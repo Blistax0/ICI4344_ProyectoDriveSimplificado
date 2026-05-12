@@ -1,0 +1,18 @@
+[22:01:01.503] Hola, soy el Usuario 1 agregando texto.
+
+[22:01:01.618] Este es el aporte del Usuario 2 al documento.
+
+[22:01:02.210] Ahora el Usuario 3 escribe su parte.
+
+[22:20:22.216] Ahora el Usuario 3 escribe su parte.
+
+[22:20:22.628] Hola, soy el Usuario 1 agregando texto.
+
+[22:20:23.495] Este es el aporte del Usuario 2 al documento.
+
+[22:20:49.464] Ahora el Usuario 3 escribe su parte.
+
+[22:20:49.879] Este es el aporte del Usuario 2 al documento.
+
+[22:20:50.354] Hola, soy el Usuario 1 agregando texto.
+
